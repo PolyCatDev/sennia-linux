@@ -2,9 +2,9 @@
 
 modules:
 
-  - type: bling
-    install:
-      - rpmfusion
+  - type: script
+    scripts:
+      - install-rpmfusion.sh
 
   - type: akmods
     base: main
