@@ -36,6 +36,7 @@ modules:
         - android-tools
         - git-lfs
         - qemu
+        - libstdc++-devel
 
         # Container Tools
         - docker-ce
